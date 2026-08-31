@@ -1,5 +1,5 @@
 export const config = {
-  track: "main",
-  greeting: "hello",
-  featureFlag: false
+  track: "customer/dev",
+  greeting: "hello customer",
+  featureFlag: true
 };
