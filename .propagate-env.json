@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "repos": {
+    "https://github.com/DrZanuff/propagate-stress-test": {
+      "provider": "github",
+      "remote": "origin",
+      "remoteUrl": "https://github.com/DrZanuff/propagate-stress-test.git",
+      "host": "github.com",
+      "repoPath": "DrZanuff/propagate-stress-test",
+      "namespace": "DrZanuff",
+      "owner": "DrZanuff",
+      "repoName": "propagate-stress-test",
+      "targetBranches": [
+        "main",
+        "release/dev",
+        "customer/dev"
+      ],
+      "tempPrefix": "temp-",
+      "branchNotes": {
+        "release/dev": "Preserve release-track config.",
+        "customer/dev": "Preserve customer-track config."
+      },
+      "verificationHints": [
+        "npm test"
+      ]
+    }
+  }
+}
